@@ -1,0 +1,43 @@
+// === KALKULATOR JAWA NGOKO ===
+wara("Sugeng rawuh nang Kalkulator Jawa Ngoko!");
+
+// 1. Minta input angka pertama
+gawe teks1 = takon("Ketik angka pertama: ");
+gawe angka1 = 0 + teks1; // Trik konversi string ke angka
+
+// 2. Minta input angka kedua
+gawe teks2 = takon("Ketik angka kedua: ");
+gawe angka2 = 0 + teks2;
+
+// 3. Minta operasi
+wara("Pilih operasi: (+)Tambah, (-)Kurangi, (*)Kali, (/)Bagi");
+gawe op = takon("Ketik simbol operasi: ");
+
+// 4. Logika hitung
+gawe hasil = 0;
+
+yen (op == "+") {
+  hasil = angka1 + angka2;
+} liyane {
+  yen (op == "-") {
+    hasil = angka1 - angka2;
+  } liyane {
+    yen (op == "*") {
+      hasil = angka1 * angka2;
+    } liyane {
+      yen (op == "/") {
+        yen (angka2 == 0) {
+          jancok "Ora iso dibagi nol, jancok!";
+        } liyane {
+          hasil = angka1 / angka2;
+        }
+      } liyane {
+        jancok "Operator ora dikenal!";
+      }
+    }
+  }
+}
+
+// 5. Tampilkan hasil
+nampilno("Hasil akhir: " + hasil);
+wara("Matur nuwun wis nggunakake Kalkulator iki!");

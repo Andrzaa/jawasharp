@@ -1,0 +1,26 @@
+{
+  "name": "vscode-jawasharp",
+  "displayName": "Jawa# Syntax Highlighting",
+  "description": "Warna-warni untuk bahasa Jawa# (.jwn)",
+  "version": "1.0.0",
+  "publisher": "andrzaa",
+  "engines": {
+    "vscode": "^1.50.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "jawasharp",
+      "aliases": ["Jawa#", "jawasharp"],
+      "extensions": [".jwn"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "jawasharp",
+      "scopeName": "source.jawasharp",
+      "path": "./syntaxes/jawasharp.tmLanguage.json"
+    }]
+  }
+}

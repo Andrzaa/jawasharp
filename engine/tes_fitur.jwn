@@ -1,0 +1,25 @@
+// 1. Tes Array
+gawe kewan = tumpuk["Kucing", "Asu", "Sapi"];
+nampilno("Jumlah kewan: " + dowo(kewan));
+
+// 2. Tes Kanggo (For-In)
+kanggo (k ing kewan) {
+  nampilno("Iki kewan: " + k);
+}
+
+// 3. Tes Logika & If
+gawe umur = 20;
+yen (umur >= 17 lan bener) {
+  wara("Wis diwasa, oleh nyetir!");
+}
+
+// 4. Tes Mutere (For) dengan Break
+mutere (gawe i = 1; i <= 5; i = i + 1) {
+  yen (i == 3) {
+    terus; // Skip angka 3
+  }
+  yen (i == 5) {
+    wayah; // Berhenti kalau 5
+  }
+  nampilno("Angka: " + i);
+}

@@ -1,0 +1,9 @@
+{
+  "name": "jawa-ngoko-engine",
+  "version": "1.0.0",
+  "description": "Engine untuk bahasa Jawa Ngoko",
+  "main": "jawa.js",
+  "scripts": {
+    "start": "node jawa.js tes_fitur.jwn"
+  }
+}
